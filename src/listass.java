@@ -1,6 +1,6 @@
 import java.util.ArrayList;
 
-public class listass {
+public class listass{
     public static void main(String[] args) {
 
         // Lista de valores enteros
